@@ -1,0 +1,43 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Alex",
+            "email": "alex@email.com"
+        },
+        {
+            "id": 1,
+            "name": "Sam",
+            "email": "sam@email.com"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "CLI Tool",
+            "owner": "Alex",
+            "description": "Python project tracker",
+            "tasks": [
+                {
+                    "id": 1,
+                    "title": "Implement add-user",
+                    "tasks": [],
+                    "status": "Complete"
+                }
+            ]
+        },
+        {
+            "id": 1,
+            "title": "Website",
+            "owner": "Alex",
+            "description": "Build company website",
+            "tasks": [
+                {
+                    "id": 1,
+                    "title": "Create homepage",
+                    "status": "Complete"
+                }
+            ]
+        }
+    ]
+}
